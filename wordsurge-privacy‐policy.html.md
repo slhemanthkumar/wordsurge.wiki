@@ -1,6 +1,3 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WordSurge Privacy Policy</title><style>body{margin:0;background:#082f38;color:#f8f2df;font:16px/1.65 system-ui,sans-serif}main{max-width:760px;margin:auto;padding:48px 22px}h1,h2{color:#ffd88b}a{color:#88e1d1}.card{background:#0e4650;padding:20px;border-radius:18px;border:1px solid #ffffff20}small{color:#b8cec9}code{color:#ffd88b}</style></head>
-<body><main>
 <h1>WordSurge Privacy Policy</h1>
 <small>Effective 7 September 2026 · Applies to WordSurge for Android (package <code>ai.arena.wordsurge</code>) and the web version</small>
 <p class="card">WordSurge is an offline word puzzle. It has no account, requests <strong>no Android permissions</strong>, contains no advertising, analytics, crash-reporting or purchase software, and does not send any information to the developer or to anyone else.</p>
